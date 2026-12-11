@@ -1,29 +1,77 @@
 {
   "version": "2.0",
-  "dataset_id": "on009133",
-  "source": "openneuro",
-  "source_id": "ds009133",
+  "pipeline_stage": "validated",
   "title": "Effects of Active and Sham tDCS on Pain Perception and Brain Activity",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Joshua Rawsthorne": {},
     "Tina Tang": {},
     "Nahian Chowdhury": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009133.v2.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on009133",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on009133",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.11.2",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.01 GB (3 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk",
+    ".xlsx"
+  ],
+  "description": "This dataset contains raw resting-state EEG and TMS-evoked EEG recordings, together with pain-outcome measures, from 42 participants who completed up to three sessions. Sessions compared active (2 mA), minimal intensity (0.3 mA), and low intensity (0.0 mA) transcranial direct current stimulation (tDCS). Recordings were made before and after stimulation. Pain ratings, heat pain threshold, and pressure pain threshold were measured immediately and 30 minutes after stimulation.",
+  "methods_description": "Participants attended up to three sessions, each with a different tDCS condition (2 mA, 0.3 mA, 0.0 mA). Resting-state EEG and TMS-evoked EEG were recorded before and after stimulation in BrainVision format. Motor-evoked potentials were recorded at baseline and about 5 and 35 minutes after stimulation. Heat pain threshold, pressure pain threshold, and pain ratings were collected immediately and 30 minutes after stimulation. All EEG data are raw and unpreprocessed.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "TMS-EEG"
+    },
+    {
+      "term": "Transcranial Direct Current Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
+    },
+    {
+      "term": "pain perception"
+    },
+    {
+      "term": "TMS-evoked potentials"
+    },
+    {
+      "term": "Pain Threshold",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017288"
+    },
+    {
+      "term": "resting-state EEG"
+    }
+  ],
+  "source_hash": "b6b45800737ca85cec9669ea51723322af76bcdec0f780a3647523b632685755"
 }
