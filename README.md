@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on009133-blue)](https://doi.org/10.82901/nemar.on009133)
+
 This dataset contains raw neurophysiological and pain-outcome data from 42 human participants who took part in up to three experimental sessions. Across the sessions, the study compared three transcranial direct current stimulation (tDCS) conditions: 
 - Active (2 mA)
 - Minimal intensity (0.3 mA)
