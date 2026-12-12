@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of Active and Sham tDCS on Pain Perception and Brain Activity",
+  "description": "This dataset provides raw resting-state EEG and TMS-evoked EEG (TEP) recordings together with pain outcome measures from 42 participants who completed up to three sessions. The sessions compared active (2 mA), minimal intensity (0.3 mA) and low intensity (0.0 mA) transcranial direct current stimulation (tDCS). EEG was recorded before and after stimulation, and pain ratings, heat pain threshold and pressure pain threshold were measured immediately and 30 minutes after stimulation.",
+  "methods_description": "Each participant completed up to three tDCS sessions (active 2 mA, minimal 0.3 mA, low 0.0 mA). Resting-state EEG and TMS-evoked EEG were recorded in BrainVision format before and after stimulation. Pain ratings, heat pain threshold and pressure pain threshold were assessed at 0 and 30 minutes post-stimulation. Motor-evoked potentials were retained as source text files. All EEG data are raw and unpreprocessed.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -9,43 +11,6 @@
     "Tina Tang": {},
     "Nahian Chowdhury": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.18112/openneuro.ds009133.v2.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on009133",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on009133",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "1.01 GB (3 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".tsv",
-    ".txt",
-    ".vhdr",
-    ".vmrk",
-    ".xlsx"
-  ],
-  "description": "This dataset contains raw resting-state EEG and TMS-evoked EEG recordings, together with pain-outcome measures, from 42 participants who completed up to three sessions. Sessions compared active (2 mA), minimal intensity (0.3 mA), and low intensity (0.0 mA) transcranial direct current stimulation (tDCS). Recordings were made before and after stimulation. Pain ratings, heat pain threshold, and pressure pain threshold were measured immediately and 30 minutes after stimulation.",
-  "methods_description": "Participants attended up to three sessions, each with a different tDCS condition (2 mA, 0.3 mA, 0.0 mA). Resting-state EEG and TMS-evoked EEG were recorded before and after stimulation in BrainVision format. Motor-evoked potentials were recorded at baseline and about 5 and 35 minutes after stimulation. Heat pain threshold, pressure pain threshold, and pain ratings were collected immediately and 30 minutes after stimulation. All EEG data are raw and unpreprocessed.",
   "keywords": [
     {
       "term": "EEG"
@@ -65,13 +30,47 @@
       "term": "TMS-evoked potentials"
     },
     {
-      "term": "Pain Threshold",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017288"
+      "term": "resting-state EEG"
     },
     {
-      "term": "resting-state EEG"
+      "term": "sham stimulation"
     }
   ],
-  "source_hash": "b6b45800737ca85cec9669ea51723322af76bcdec0f780a3647523b632685755"
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds009133.v2.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on009133",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on009133",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "1.01 GB (3 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk",
+    ".xlsx",
+    ".yml"
+  ],
+  "source_hash": "a02d251aa34cf04b0c50a603bacdd1779dfff95cb28b1b14941de6e0dbaaed2f"
 }
